@@ -23,7 +23,7 @@ C4 captures RGB565 frames from the OV7670 camera. An 8-bit parallel link transfe
 | [E1/E2](campaign/e1-e2/) and [E3](campaign/e3/) | Archived campaign launchers and E1/E2 analysis |
 | [VERIFY audit](campaign/verification/audit_c4_verify.py) | Offline audit for saved C4 verification packets |
 
-The shared runtime contains optional sensor code. The thesis campaign ran with sensors and fusion disabled. The repository contains source and project constraints. Model weights, run data, images, generated bitstreams, evidence receipts, and the separate C4R and C4D builds are excluded.
+The shared runtime contains optional sensor code. The thesis campaign ran with sensors and fusion disabled. The repository contains source and project constraints. The [Appendix F evidence bundle](evidence/) provides selected measurement tables, simulation ledgers, and score reports. Model weights, raw run recordings, images, generated bitstreams, evidence receipts, and the separate C4R and C4D builds are excluded.
 
 ## Build and inspect
 
