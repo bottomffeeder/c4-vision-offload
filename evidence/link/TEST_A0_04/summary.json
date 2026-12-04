@@ -1,0 +1,12 @@
+{
+  "arm_label": "A0",
+  "mode": "FULL",
+  "requested_seconds": 300.0,
+  "measurement_start_monotonic": 4786.591462129,
+  "measurement_end_monotonic": 5086.591462129,
+  "measurement_capture_frames": 9042,
+  "measurement_completed_inferences": 4173,
+  "capture_interval_fps": 30.141843514324528,
+  "first_validated_frame_monotonic": 4786.616916871,
+  "last_validated_frame_monotonic": 5086.56539201
+}
